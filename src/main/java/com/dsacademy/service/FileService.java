@@ -22,7 +22,7 @@ public class FileService {
      * @param employees - список сотрудников для сохранения
      * @param filename - имя или путь файла для записи
      * @throws IllegalArgumentException - если список сотрудников null или имя файла null/пустое
-     * @throws RuntimeException - если возникает IOException при записи в файл, обёртывает оригинальное исключение
+     * @throws RuntimeException - если возникает IOException при записи в файл
      */
     public void saveEmployeesToFile(List<Employee> employees, String filename) {
         if (employees == null) {
@@ -44,12 +44,12 @@ public class FileService {
     /**
      * Читает список сотрудников из указанного файла и возвращает его.
      * Метод парсит данные из файла
-     * Пустые строки пропускаются. Если строка имеет некорректный формат (например, не число в поле id или salary),
+     * Пустые строки пропускаются. Если строка имеет некорректный формат
      * она пропускается с выводом ошибки в консоль. Использует try-with-resources для гарантированного
      * закрытия потока чтения.
      *
      * @param filename имя или путь файла для чтения (не должно быть null или пустым)
-     * @return список объектов Employee, загруженных из файла (пустой, если файл пустой или все строки некорректны)
+     * @return список объектов Employee, загруженных из файла
      * @throws IllegalArgumentException если имя файла null или пустое
      * @throws FileLoadException если файл не найден (FileNotFoundException) или произошла ошибка чтения
      */

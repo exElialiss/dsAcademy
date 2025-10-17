@@ -49,7 +49,7 @@ public class EmployeeService {
     /**
      * Преобразует список в HashMap, где ключом будет строка "id+" + id, а значением - сам сотрудник.
      * @param employees - список сотрудников
-     * @return возвращает Map (HashMap)
+     * @return возвращает Map (HashMap) с сотрудниками
      */
     public Map<String, Employee> getEmployeeMap(List<Employee> employees) {
         Map<String, Employee> map = new HashMap<>();
