@@ -1,0 +1,4 @@
+id: 2; first name: Rob; last name: Smirnov; salary: 70000
+id: 4; first name: Alex; last name: Alexov; salary: 70000
+id: 5; first name: Tom; last name: Tomov; salary: 80000
+id: 7; first name: Alex; last name: Alexov; salary: 100000
